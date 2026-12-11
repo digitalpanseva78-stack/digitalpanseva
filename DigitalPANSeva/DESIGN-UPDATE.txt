@@ -1,0 +1,8 @@
+DIGITAL PAN SEVA — AUTHENTICATION DESIGN UPDATE
+
+- Register and Login now use distinct visual identities rather than matching generic panels.
+- Registration is a compact, wider desktop form with tighter spacing, clear account-type selection, and a teal/green premium palette.
+- Login remains a focused, narrower sign-in card with a calm navy/blue palette.
+- Mobile layouts use reduced padding and responsive field/role layouts to avoid unnecessarily tall or oversized cards.
+- Existing HTML IDs, form controls, payment/UTR flow, email OTP flow, password reset flow, role selection, and JavaScript hooks were preserved.
+- Shared website pages and their styling were not broadly changed, to avoid disturbing working dashboard, admin, PAN application, and tracking screens.
