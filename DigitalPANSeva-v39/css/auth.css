@@ -1,0 +1,58 @@
+/* Login / Register pages: centered card layout (loaded after style.css) */
+body.auth{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 14px 22px;font-size:15px;line-height:1.5;
+  background:radial-gradient(900px 420px at 50% -120px,#dfe8ff 0,transparent 70%),linear-gradient(180deg,#f4f7ff,#eaf0fb)}
+.au-top{width:100%;max-width:440px;display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-size:.84rem}
+.au-top a{color:#334a8a;font-weight:700;display:inline-flex;gap:6px;align-items:center}
+.au-card{width:100%;max-width:440px;background:#fff;border-radius:22px;overflow:hidden;border:1px solid #dfe6f6;box-shadow:0 24px 60px #0d1b4f1c}
+.au-card.wide{max-width:540px}.au-top.wide{max-width:540px}
+
+/* Header block */
+.au-head{text-align:center;padding:30px 24px 26px;background:linear-gradient(180deg,#e8efff 0,#f6f3ff 100%);border-bottom:1px solid #e3e9f8}
+.au-head h2{font-size:1.02rem;font-weight:800;color:#0b1437;line-height:1.25}
+.au-head h2 em{display:block;font-style:normal;color:#2563eb;font-size:1.22rem}
+.au-logo{width:88px;height:88px;margin:16px auto 12px;border-radius:50%;background:#fff;border:3px solid #2563eb;display:grid;place-items:center;box-shadow:0 10px 24px #2563eb33}
+.au-logo i{font-size:2rem;background:linear-gradient(135deg,#2563eb,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
+.au-tag{font-weight:800;font-size:.95rem;color:#0b1437}
+.au-desc{margin:6px auto 0;max-width:330px;font-size:.78rem;color:#55607f}
+.au-chips{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:12px}
+.au-chips span{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;background:#fff;border:1px solid #d6e0f7;font-size:.72rem;font-weight:700;color:#2a3d7a}
+
+/* Form body */
+.au-form{padding:22px 24px 24px}
+.au-form h1{font-size:1.15rem;margin-bottom:2px}
+.au-form .sub{color:#667799;font-size:.84rem;margin-bottom:6px}
+.au-form label{display:block;margin-top:14px;font-weight:700;font-size:.8rem;color:#26325c}
+.au-form .ifield input{padding:12px 44px 12px 42px;border-radius:12px;font-size:.92rem;background:#f8faff}
+.au-form .ifield input:focus{border-color:#2563eb;background:#fff;box-shadow:0 0 0 4px #2563eb1f;outline:0}
+.au-form .eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;color:#7c8bb5;width:36px;height:36px;cursor:pointer}
+.lrow{display:flex;justify-content:flex-end;margin-top:8px;font-size:.8rem}.lrow a{color:#2563eb;font-weight:700;text-decoration:underline}
+.au-form .btn.pri.full{padding:13px;font-size:.98rem;border-radius:12px;margin-top:16px;box-shadow:0 10px 22px #2563eb40}
+.au-form .btn.ghost.full{margin-top:0;padding:11px;font-size:.9rem;border-radius:12px}
+.au-form .or{margin:18px 0 12px}
+.au-form .trustrow{margin-top:16px;padding-top:12px;justify-content:center;gap:14px;font-size:.72rem}
+.au-form .sec-title{margin-top:18px;display:flex;align-items:center;gap:8px;font-size:.72rem}
+.au-form .sec-title .n{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#2563eb;color:#fff;font-style:normal;font-size:.7rem}
+.au-form .roles{grid-template-columns:repeat(3,1fr);gap:8px}
+.au-form .rcard{padding:10px 8px;border-radius:12px;align-items:center;text-align:center}
+.au-form .rcard i{width:32px;height:32px;font-size:.85rem;margin-bottom:4px}
+.au-form .rcard b{font-size:.8rem}.au-form .rcard small{font-size:.7rem}
+.au-form .rcard.on::after{display:none}
+.au-form .row2{grid-template-columns:1fr 1fr;gap:10px}
+.au-form .uidbox{margin-top:14px}
+.au-form .note{font-size:.74rem}
+.au-form .chk{margin-top:16px;font-size:.78rem}
+.au-form .msg{font-size:.84rem}
+
+/* Footer */
+.au-foot{width:100%;max-width:440px;margin-top:16px;text-align:center;font-size:.74rem;color:#667799}
+.au-foot.wide{max-width:540px}
+.au-foot .sup{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-bottom:8px}
+.au-foot .sup a,.au-foot .sup span{color:#334a8a;font-weight:600;display:inline-flex;gap:6px;align-items:center}
+.au-foot p{margin-top:4px}
+
+@media(max-width:480px){
+  body.auth{padding:16px 10px}
+  .au-head{padding:24px 16px 20px}.au-form{padding:18px 16px 20px}
+  .au-form .row2{grid-template-columns:1fr}
+  .au-form .uidbox{margin-top:0}
+}

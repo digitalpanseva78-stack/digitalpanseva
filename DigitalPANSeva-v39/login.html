@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/auth.css"><title>Login | Digital PAN Seva</title><meta name="robots" content="noindex,nofollow"></head><body data-page="login" class="auth">
+<div class="au-top"><a href="index.html"><i class="fa-solid fa-arrow-left"></i> Home</a><a href="register.html"><i class="fa-solid fa-user-plus"></i> Register</a></div>
+<main class="au-card">
+<div class="au-head"><h2>Welcome To<em>Digital PAN Seva</em></h2><div class="au-logo"><i id="lbadge" class="fa-solid fa-id-card"></i></div><div class="au-tag">Your PAN, Our Responsibility</div><p class="au-desc">Apply, correct aur reprint karein apna PAN &mdash; fast, secure aur trusted partner network ke saath.</p>
+<div class="au-chips"><span><i class="fa-solid fa-user-plus"></i>New PAN</span><span><i class="fa-solid fa-pen-to-square"></i>Correction</span><span><i class="fa-solid fa-print"></i>Reprint</span></div></div>
+<form id="f" class="au-form">
+<div id="lgv"><h1 id="lt">Log in to your account</h1><p class="sub" id="ls">Apna User ID aur password likhkar login karein.</p>
+<label for="email" id="elab">User ID</label><div class="ifield"><i class="fa-regular fa-user"></i><input id="email" name="username" type="text" required autocomplete="username" autocapitalize="none" placeholder="Apna User ID likhein"></div>
+<label for="password">Password</label><div class="ifield"><i class="fa-solid fa-lock"></i><input id="password" name="password" type="password" required autocomplete="current-password" placeholder="Password"><button type="button" class="eye" id="eye" aria-label="Show password"><i class="fa-regular fa-eye"></i></button></div>
+<div class="lrow"><a href="#" id="forgot">Forgot password?</a></div>
+<button class="btn pri full" id="lgo"><i class="fa-solid fa-right-to-bracket"></i> Log In</button><p class="msg" id="m" role="alert"></p></div>
+<div id="rsv" class="hide"><h1>Reset password</h1><p class="sub" id="rsub">Apna registered email likhein. Hum OTP bhejenge.</p>
+<label for="remail">Email</label><div class="ifield"><i class="fa-regular fa-envelope"></i><input id="remail" type="email" autocomplete="email" placeholder="you@example.com"></div>
+<button type="button" class="btn pri full" id="rsend">Send OTP</button>
+<div id="rbox" class="hide"><label for="rotp">OTP</label><div class="ifield"><i class="fa-solid fa-hashtag"></i><input id="rotp" inputmode="numeric" maxlength="8" autocomplete="one-time-code" placeholder="Email me aaya OTP"></div>
+<label for="rpw">Naya password</label><div class="ifield"><i class="fa-solid fa-key"></i><input id="rpw" type="password" autocomplete="new-password" placeholder="Letter + number, min 6"></div>
+<label for="rpw2">Password dobara likhein</label><div class="ifield"><i class="fa-solid fa-key"></i><input id="rpw2" type="password" autocomplete="new-password" placeholder="Confirm password"></div>
+<button type="button" class="btn pri full" id="rset">Password badlein</button></div>
+<p class="msg" id="rm" role="status"></p>
+<p style="text-align:center;margin-top:12px"><a href="#" id="rback" style="font-weight:700;color:#2563eb"><i class="fa-solid fa-arrow-left"></i> Login par wapas</a></p></div>
+<div class="nonadm"><div class="or"><span>naya account?</span></div><a class="btn full ghost" href="register.html"><i class="fa-solid fa-user-plus"></i> Create your account</a></div>
+<div class="trustrow"><span><i class="fa-solid fa-shield-halved"></i> Secure login</span><span><i class="fa-solid fa-headset"></i> Support</span><span><i class="fa-solid fa-bolt"></i> Fast</span></div>
+</form></main>
+<footer class="au-foot"><div class="sup"><a data-sup-href="email"><i class="fa-regular fa-envelope"></i><span data-sup="email">digitalpanseva78@gmail.com</span></a><a data-sup-href="phone"><i class="fa-solid fa-phone"></i><span data-sup="phone">+91 9576239148</span></a><a href="https://whatsapp.com/channel/0029VbD0UXI002T4feMc1g0b" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Channel</a></div><p>Digital PAN Seva ek private service provider hai, government website nahi hai.</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script charset="utf-8" src="js/config.js"></script><script charset="utf-8" src="js/script.js"></script></body></html>
